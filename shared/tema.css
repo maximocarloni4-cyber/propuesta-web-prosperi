@@ -1,0 +1,9 @@
+/* Luciano Prosperi Bienes Raíces: colores y letras. Cambiá acá y cambia toda la web */
+:root{
+  --paper:#F5F6F8; --paper2:#E4E8EF; --field:#FFFFFF;
+  --ink:#1B2230; --soft:#434B5B; --muted:#5A6375;
+  --line:#CFD5E0; --edge:#7B8495;
+  --accent:#213F86; --accent2:#182F66; --on:#FFFFFF; --accent-t:#213F86;
+  --disp:'Barlow Condensed',Georgia,serif; --sans:'Barlow',system-ui,sans-serif;
+  --dw:600; --ds:1.16; --ds3:1.16; --ls:0; --r:2px; --rb:2px;
+}
