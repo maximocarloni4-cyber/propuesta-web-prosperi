@@ -67,3 +67,6 @@ dialog.lu{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height
 @media(max-width:460px){.lg b{font-size:1.18rem}.lg small{font-size:.63rem}}
 .dest{align-items:start}
 .pm{display:none;font:600 2.3rem/1 var(--disp);color:var(--azul)}@media(max-width:980px){.pm{display:block}}
+
+.dc0{display:none}@media(max-width:860px){.dl0{display:none}.dc0{display:inline}.draft{font-size:.74rem;padding:6px 8px;white-space:nowrap}}
+@media(max-width:1000px){.fab{transition:opacity .2s,visibility .2s}.fab.tapa{opacity:0;visibility:hidden}.vm{left:18px;translate:0 0}}

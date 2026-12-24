@@ -61,3 +61,7 @@ const J=$('#ajuste');if(J){const u=()=>{const a=+$('#ja').value,p=+$('#jp').valu
 const Y=$('#liq');if(Y){const u=()=>{const a=+$('#la').value,c=a*.06;$('#lao').textContent='$'+nf(a);$('ul',Y).innerHTML=[['Alquiler cobrado',nf(a)],['Administración (6%, ejemplo)','– '+nf(c)],['Arreglo de canilla, con factura','– 18.000']].map((x,i)=>`<li><span>${x[0]}</span><b>${i?x[1].replace('– ','– $'):'$'+x[1]}</b></li>`).join('');$('.n',Y).textContent='$'+nf(a-c-18000)};Y.addEventListener('input',u);u()}
 if($('#of'))mapa([],{});if($('#of')&&map){map.setView([-33.0213,-60.8795],16)}
 mf()})();
+
+// En el celular el WhatsApp flotante se corre cuando hay un boton o un campo debajo
+(()=>{const f=document.querySelector('.fab');if(!f)return;let t=0;const v=()=>{t=0;const r=f.getBoundingClientRect(),h=innerWidth<1001&&[...document.querySelectorAll('main .btn,main button,main select,main input,.pie a')].some(b=>{const q=b.getBoundingClientRect();return!b.classList.contains('vm')&&q.width&&q.right>r.left-6&&q.left<r.right+6&&q.bottom>r.top-6&&q.top<r.bottom+6});f.classList.toggle('tapa',h)};
+addEventListener('scroll',()=>{if(!t)t=requestAnimationFrame(v)},{passive:true});addEventListener('load',v);v()})();
